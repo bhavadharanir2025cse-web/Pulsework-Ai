@@ -1,0 +1,10 @@
+
+**/node_modules/
+**/logs/
+*.log
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+.vscode/
